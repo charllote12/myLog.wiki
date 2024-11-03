@@ -1,1 +1,1 @@
-Welcome to the myLog wiki!
+日記、日誌、ログ。
